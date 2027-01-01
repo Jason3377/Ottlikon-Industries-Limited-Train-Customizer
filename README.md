@@ -1,3 +1,5 @@
+<img src="icon/train-customizer-icon-512.png" alt="Train Customizer icon" width="256">
+
 # Ottlikon Industries Limited: Train Customizer
 
 Design your own trains and track types for Subway Builder in a visual in-game editor. Click a part of the train to change it: doors, seats, speed, acceleration curve, length and the tracks it runs on.
