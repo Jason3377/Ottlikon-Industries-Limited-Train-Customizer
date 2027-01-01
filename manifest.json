@@ -1,0 +1,9 @@
+{
+    "id": "train-customizer",
+    "name": "Train Customizer",
+    "version": "1.0.0",
+    "description": "Design your own trains and track types in an in-game visual editor.",
+    "author": { "name": "AdAstra37" },
+    "main": "index.js",
+    "dependencies": { "subway-builder": ">=1.8.7" }
+}
